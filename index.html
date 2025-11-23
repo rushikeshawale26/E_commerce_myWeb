@@ -1,0 +1,341 @@
+<!-- index.html (C - professional) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <title>Shopping-line</title>
+</head>
+
+<body>
+  <div class="site-wrapper">
+    <header class="site-header">
+      <nav class="nav-bar container">
+        <div class="logo">
+          <h4>SHOP<span>LINE</span></h4>
+        </div>
+
+        <input id="menu-toggle" type="checkbox" />
+        <label for="menu-toggle" class="nav-icons" aria-hidden="true">☰</label>
+
+        <div class="nav-items" id="main-nav" role="navigation" aria-label="Main">
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-icons2" aria-hidden="true">
+          <img id="search" src="icons/search_Icon.svg" alt="" />
+          <img id="oredr" src="icons/shopping_cart_checkout__icon.svg" alt="" />
+          <a href="login.html">
+            <img  id=" account" src="icons/account_Icon.svg" alt="" />
+          </a>
+          <img id="favorite" src="icons/favorite_Icon.svg" alt="" />
+        </div>
+      </nav>
+    </header>
+
+    <!-- Banner (uses uploaded image path) -->
+    <header class="banner">
+      <img src="assets/img1.png" alt="Banner image" />
+    </header>
+
+    <!-- Horizontal auto-scroll section -->
+    <section class="scroll-wrap" aria-label="Auto scrolling offers">
+      <div class="section-inner">
+        <!-- TRACK: place original set of cards, then duplicate same set -->
+        <div class="track" role="list">
+          <!-- ORIGINAL SET -->
+          <div class="card" role="listitem" aria-label="Offer 1">
+            <img src="assets/sale_New.jpg" alt="" />
+          </div>
+
+          <div class="card" role="listitem" aria-label="Offer 2">
+            <img src="assets/new_banner.jpg" alt="" />
+          </div>
+
+          <div class="card" role="listitem" aria-label="Offer 3">
+            <img src="assets/mobile_accessories.jpg" alt="" />
+          </div>
+
+          <div class="card" role="listitem" aria-label="Offer 4">
+            <img src="assets/02_Fitness.jpg" alt="" />
+          </div>
+
+          <!-- DUPLICATE SET (must be identical count/approx equal widths) -->
+          <div class="card" role="listitem" aria-hidden="true">
+            <img src="assets/sale_New.jpg" alt="" />
+          </div>
+
+          <div class="card" role="listitem" aria-hidden="true">
+            <img src="assets/new_banner.jpg" alt="" />
+          </div>
+
+          <div class="card" role="listitem" aria-hidden="true">
+            <img src="assets/mobile_accessories.jpg" alt="" />
+          </div>
+          <div class="card" role="listitem" aria-hidden="true">
+            <img src="assets/02_Fitness.jpg" alt="" />
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <div class="section1">
+      <h4>Clothing for Men and Women</h4>
+
+      <!-- PRODUCTS GRID WRAPPER -->
+      <div class="products">
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/new.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Men Navy Blue Solid Sweatshirt</h3>
+            <p class="brand">United Colors of Benetton</p>
+            <p class="price">Rs 2599</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/new3.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Women’s Studded Black Leather Biker Jacket</h3>
+            <p class="brand">TrendRiders</p>
+            <p class="price">₹3,999/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/new_men.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Men’s Black Full-Zip Sports Jacket</h3>
+            <p class="brand">ActiveGear Pro</p>
+            <p class="price">₹2,499/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/shoes.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Girls’ Sparkly Party Wear Shoes </h3>
+            <p class="brand">Princess Stepz</p>
+            <p class="price">₹1,299/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+        <!--  -->
+      </div>
+    </div>
+  </section>
+  <!-- -------------------------END PRODUCTS GRID_1---------------------------------------------------- -->
+  <!-- start GRID Product_2 -->
+  <div class="section2">
+    <div class="products">
+      <div class="product-card">
+        <div class="img-box">
+          <img src="assets/new_8.jpeg" alt="" />
+        </div>
+        <div class="info">
+          <h3 class="title">Women’s Stylish Blue Maxi Dress with Shrug</h3>
+          <p class="brand">Elegance Couture</p>
+          <p class="price">₹1,499/-</p>
+          <button class="add-btn">add to cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="assets/new_7.jpeg" alt="" />
+        </div>
+        <div class="info">
+          <h3 class="title">Men’s Checkered Formal/Casual Shirts (Set of 2)</h3>
+          <p class="brand">Urban Style Hub</p>
+          <p class="price">₹999/- (for both)</p>
+          <button class="add-btn">add to cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="assets/new_9.jpeg" alt="" />
+        </div>
+        <div class="info">
+          <h3 class="title">Green Printed Partywear Anarkali Gown</h3>
+          <p class="brand">Ethniq Fashion</p>
+          <p class="price">₹1,899/-</p>
+          <button class="add-btn">add to cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="img-box">
+          <img src="assets/New_6.jpeg" alt="" />
+        </div>
+        <div class="info">
+          <h3 class="title">Men's Slim Fit Grey Formal Shir</h3>
+          <p class="brand">Classic Office Wear</p>
+          <p class="price">₹699/-</p>
+          <button class="add-btn">add to cart</button>
+        </div>
+      </div>
+      <!--  -->
+    </div>
+  </div>
+  </div>
+  </section>
+  <!-- -------------------END PRODUCTS GRID_2-------------------------------- -->
+  <!-- ----------------Start Accessories product_1-------------------------- -->
+  <section>
+    <div class="section3">
+      <h4>Accessories for Men and Women</h4>
+
+      <!-- PRODUCTS GRID WRAPPER -->
+      <div class="products">
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/watch.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Fitness Activity Tracker Band (Heart Rate + Steps)</h3>
+            <p class="brand">FitGear Active</p>
+            <p class="price">₹899/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/mobile.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Nothing Phone (3a) Pro 5G – Grey, 12GB RAM, 256GB Storage</h3>
+            <p class="brand">Nothing</p>
+            <p class="price">₹39,999/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/smart_watch2.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">Bluetooth Calling Smart Watch with Fitness Tracker</h3>
+            <p class="brand">TechTime Pro</p>
+            <p class="price">₹1,599/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="img-box">
+            <img src="assets/earphones_.jpg" alt="" />
+          </div>
+          <div class="info">
+            <h3 class="title">True Wireless Stereo Earbuds with Noise Reduction</h3>
+            <p class="brand">SoundBeat X</p>
+            <p class="price">₹1,299/-</p>
+            <button class="add-btn">add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END PRODUCTS GRID -->
+  <!-- -----------Delivery Icons section----------------------------------  -->
+  <section id="features">
+    <div class="icon-container">
+      <div class="img-wrapper">
+        <img src="assets/icon1.png" alt="">
+      </div>
+      <h4>Free Delivery</h4>
+    </div>
+    <!--  -->
+    <div class="icon-container">
+      <div class="img-wrapper">
+        <img src="assets/icon2.png" alt="">
+      </div>
+      <h4>Money Back Gurantee</h4>
+    </div>
+    <!--  -->
+    <div class="icon-container">
+      <div class="img-wrapper">
+        <img src="assets/icon3.png" alt="">
+      </div>
+      <h4>Always Support</h4>
+    </div>
+    <!--  -->
+    <div class="icon-container">
+      <div class="img-wrapper">
+        <img src="assets/icon4.png" alt="">
+      </div>
+      <h4>Secure Payment</h4>
+    </div>
+    <!--  -->
+  </section>
+  <!-- --------------------------------------footer section --------------------------------------------->
+  <section>
+    <footer class="footer">
+      <div class="footer-container">
+
+        <!-- 1: Logo + About -->
+        <div class="footer-col">
+          <h2 class="footer-logo">ShopLine</h2>
+          <p>Best products at best prices. Fast delivery & easy returns.</p>
+        </div>
+
+        <!-- 2: categories-->
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- useful links -->
+        <div class="footer-col">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Retuns</a></li>
+            <li><a href="#">FIQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacts</h3>
+          <p>📍 Kolhapur, Maharashtra</p>
+          <p>📧 support@shop.com</p>
+          <p>📞 +91 9876543210</p>
+        </div>
+      </div>
+
+      <p class="footer-bottom">© 2025 ShopLine. All rights reserved.</p>
+    </footer>
+  </section>
+</body>
+
+</html>
